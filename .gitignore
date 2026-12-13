@@ -1,0 +1,9 @@
+build/
+build_board/
+*.o
+*.out
+.vscode/
+.idea/
+
+model_*/
+*.plan
